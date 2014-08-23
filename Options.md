@@ -47,4 +47,4 @@ By default, all selected arrangements for a song are saved into a single tab fil
 By default, RocksmithToTab will export the highest available difficulty level for each song. If you want to export a lower level, you can specify it with `-d 5`. 0 is the lowest available difficulty level, whereas the maximum depends on each song. 
 
 ### Changing default values
-Not happy with the default settings? Create a .bat file to call RocksmithToTab with your own preferred defaults!
+Not happy with the default settings? Create a .bat file to call RocksmithToTab with your own preferred defaults! [[See here|BatFileTricks]].
