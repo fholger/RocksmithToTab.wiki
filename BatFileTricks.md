@@ -21,4 +21,22 @@ BatchConvert.bat \Path\To\Rocksmith2014\dlc
 ```
 Then watch the magic happen. 
 
+_For those of us, who don't want to use the command call:_
+Alternatively, you can paste the following code into your BatchConvert.bat and edit the paths. When you double-click the file, it will convert all DLCs as well as official songs into your target folder.
+```
+title RocksmithToTab Batch-Convert
+
+REM Dear user, please define your paths:
+set RS_PATH=D:\Games\Steam\SteamApps\common\Rocksmith2014
+set GP5_PATH="D:\GP5 Sammlung"
+
+REM This will convert all files in the DLC folder:
+for /r %RS_PATH%\dlc %%f IN (*.psarc) do (
+  RocksmithToTab.exe -o %GP5_PATH% %%f
+)
+
+REM This will convert the retail songs:
+RocksmithToTab.exe %RS_PATH%\songs.psarc -o %GP5_PATH%
+```
+
 Note: You may see a few error messages. This is due to the Mac versions of your DLC, which this program version cannot convert. You can ignore these errors.
