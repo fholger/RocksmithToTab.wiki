@@ -44,9 +44,9 @@ For those who wanna use it per file option (put it in RocksmithToTab.exe folder)
 ```
 title RocksmithToTab Batch-Convert 2
 
-REM Define your paths:
+REM Define your paths without spaces:
 set RS_PATH=%1
-set GP5_PATH=%~dp1
+set GP5_PATH="%~dp1"
 set RS2TAB=%~dp0
 set FORMAT=gp5
 
