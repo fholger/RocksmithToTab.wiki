@@ -39,4 +39,22 @@ REM This will convert the retail songs:
 RocksmithToTab.exe %RS_PATH%\songs.psarc -o %GP5_PATH%
 ```
 
+For those who wanna use it per file option (put it in RocksmithToTab.exe folder):
+
+```
+title RocksmithToTab Batch-Convert 2
+
+REM Define your paths:
+set RS_PATH=%1
+set GP5_PATH=%~dp1
+set RS2TAB=%~dp0
+set FORMAT=gp5
+
+REM Convert retail songs:
+if "%~x1"==".xml" (
+    %RS2TAB%\RocksmithToTab.exe %RS_PATH% -o %GP5_PATH% -f %FORMAT% -x
+) else (
+    %RS2TAB%\RocksmithToTab.exe %RS_PATH% -o %GP5_PATH% -f %FORMAT%
+)
+```
 Note: You may see a few error messages. This is due to the Mac versions of your DLC, which this program version cannot convert. You can ignore these errors.
