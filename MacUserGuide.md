@@ -16,3 +16,8 @@ For example, if you want to convert all the on-disc songs of Rocksmith 2014, her
 ```
 mono RocksmithToTab.exe ~/Library/Application\ Support/Steam/SteamApps/common/Rocksmith2014/songs.psarc
 ```
+
+To get the DLC is just:
+```
+mono RocksmithToTab.exe ~/Library/Application\ Support/Steam/SteamApps/common/Rocksmith2014/dlc/*.psarc
+```
